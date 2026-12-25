@@ -70,7 +70,7 @@ You also need a **free API key** from one of these:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/amitmohite078-bot/cognitic-tender-iq.git
+git clone https://github.com/appajicse2004-gif/cognitic-tender-iq
 cd cognitic-tender-iq
 ```
 
@@ -284,5 +284,5 @@ This project is developed for **CRPF (Central Reserve Police Force)** government
 ---
 
 <p align="center">
-  Built with ❤️ using Node.js, Vite & Google Gemini AI
+  Built with ❤️ using Node.js, and in collaboration with team cognitic
 </p>
