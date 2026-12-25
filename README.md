@@ -4,7 +4,7 @@
 
 Cognitic Tender IQ automates the evaluation of complex government tender submissions. It parses heterogeneous documents (PDF, DOCX, scanned images via OCR), extracts eligibility criteria using AI, performs automated compliance checks on bidder submissions, and generates auditable reports.
 
----
+#this is for anyone trying to access this project, this is made opensource for you to see and check the application on your own accord and feel free to report any issue with it, we have given step by step process to run this on your machine from here .
 
 ## 📋 Table of Contents
 
@@ -106,7 +106,7 @@ OPENROUTER_API_KEY=sk-or-v1-your-actual-api-key-here
 PORT=3001
 ```
 
-> ⚠️ **Important:** Never commit your `.env` file to Git. It is already listed in `.gitignore`.
+
 
 ### Step 4: Start the Backend Server
 
@@ -147,7 +147,7 @@ Open your browser and navigate to:
 http://localhost:5173
 ```
 
-🎉 **You're all set!** The platform is now running locally.
+**You're all set!** The platform is now running locally.
 
 ---
 
